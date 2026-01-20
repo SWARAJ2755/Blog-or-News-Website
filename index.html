@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog Expert - Master web development with expert tutorials on HTML, CSS, JavaScript, and modern web technologies.">
+    <title>Blog Expert | Master Web Development & Technology</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-b">B</span><span class="logo-text">log</span>
+                <span class="logo-e">E</span><span class="logo-text">xpert</span>
+            </div>
+            
+            <nav class="nav">
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#topics">Topics</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="subscribe-btn">Subscribe</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content animate-fade-in">
+            <span class="hero-badge">Featured</span>
+            <h1 class="hero-title animate-slide-up">Master CSS Flexbox: Complete Guide for Responsive Layouts</h1>
+            <p class="hero-excerpt animate-slide-up" style="animation-delay: 0.2s">Learn how to use CSS Flexbox to create flexible, responsive layouts without complicated grid systems.</p>
+            
+           
+            
+            <button class="hero-btn animate-slide-up" style="animation-delay: 0.4s">Read Article</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="articles-section" id="articles">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Recent Articles</h2>
+                    <p class="section-subtitle">Explore in-depth guides and tutorials on web development</p>
+                </div>
+
+                <!-- Category Filter -->
+                <div class="category-filter" id="categoryFilter">
+                    <button class="filter-btn active" data-category="All">All</button>
+                    <button class="filter-btn" data-category="Web Development">Web Development</button>
+                    <button class="filter-btn" data-category="JavaScript">JavaScript</button>
+                    <button class="filter-btn" data-category="CSS">CSS</button>
+                    <button class="filter-btn" data-category="HTML">HTML</button>
+                </div>
+
+                <!-- Articles Grid -->
+                <div class="articles-grid" id="articlesGrid">
+                    <!-- Articles will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Topics Section -->
+        <section class="topics-section" id="topics">
+            <div class="container">
+                <h2>Popular Topics</h2>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <div class="topic-icon">🎨</div>
+                        <h3>CSS Mastery</h3>
+                        <p>From Flexbox to Grid, animations to responsive design</p>
+                        <a href="#" class="topic-link">Explore CSS →</a>
+                    </div>
+                    <div class="topic-card">
+                        <div class="topic-icon">⚡</div>
+                        <h3>JavaScript Essentials</h3>
+                        <p>ES6, async/await, DOM manipulation, and best practices</p>
+                        <a href="#" class="topic-link">Learn JavaScript →</a>
+                    </div>
+                    <div class="topic-card">
+                        <div class="topic-icon">📝</div>
+                        <h3>HTML Fundamentals</h3>
+                        <p>Semantic HTML, accessibility, forms, and structure</p>
+                        <a href="#" class="topic-link">Master HTML →</a>
+                    </div>
+                    <div class="topic-card">
+                        <div class="topic-icon">📱</div>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first approach, media queries, and optimization</p>
+                        <a href="#" class="topic-link">Explore Responsive →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="container newsletter-container">
+                <h2>Get Weekly Web Development Tips</h2>
+                <p>Subscribe to receive our latest articles and tutorials directly in your inbox</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Blog Expert</h3>
+                    <p>Master web development with expert tutorials on HTML, CSS, JavaScript, and modern web technologies.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Topics</h4>
+                    <ul>
+                        <li><a href="#topics">Web Development</a></li>
+                        <li><a href="#topics">JavaScript</a></li>
+                        <li><a href="#topics">CSS</a></li>
+                        <li><a href="#topics">HTML</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#articles">All Articles</a></li>
+                        <li><a href="#">Code Snippets</a></li>
+                        <li><a href="#">Tools & Resources</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+           
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
